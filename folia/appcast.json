@@ -1,11 +1,11 @@
 {
   "app": "folia",
-  "build": 409,
-  "commit": "7ef3893",
-  "url": "https://github.com/kedavra-code/releases/releases/download/folia-409/folia.dmg",
-  "sha256": "6805fea31fe8170632dd5df66bf28908cefbb891e5c6d816c62af315c04f33d3",
+  "build": 410,
+  "commit": "5f76995",
+  "url": "https://github.com/kedavra-code/releases/releases/download/folia-410/folia.dmg",
+  "sha256": "1bf3f5925faa5e83ed44e7f962a8731ad91d02afd2d21f326ff4c6139b2b7d67",
   "minimumSystemVersion": "26.0",
-  "notes": "Drag a calendar event into folia: its meeting page\nMails dragged out of Outlook become pages too",
+  "notes": "Small fixes and improvements.",
   "entries": [
     {
       "build": 409,
