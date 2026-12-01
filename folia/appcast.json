@@ -1,12 +1,24 @@
 {
   "app": "folia",
-  "build": 401,
-  "commit": "d4d8236",
-  "url": "https://github.com/kedavra-code/releases/releases/download/folia-401/folia.dmg",
-  "sha256": "34870ff33ef1375a1b12c0180a840dc58b9ac084826a6131b3ed8e944e2eee18",
+  "build": 409,
+  "commit": "7ef3893",
+  "url": "https://github.com/kedavra-code/releases/releases/download/folia-409/folia.dmg",
+  "sha256": "6805fea31fe8170632dd5df66bf28908cefbb891e5c6d816c62af315c04f33d3",
   "minimumSystemVersion": "26.0",
-  "notes": "Drag a mail into folia: it becomes a page",
+  "notes": "Drag a calendar event into folia: its meeting page\nMails dragged out of Outlook become pages too",
   "entries": [
+    {
+      "build": 409,
+      "date": "2026-12-01",
+      "title": "Drag a calendar event into folia: its meeting page",
+      "detail": "Drag a meeting out of Outlook or the Calendar app onto a section: folia makes the page Prepare makes, with the agenda and the people, or opens the page the meeting has. Anywhere else in the window it works as Prepare does. For a meeting of a series, folia reads from the drag which one it is; when it cannot tell, it says so."
+    },
+    {
+      "build": 404,
+      "date": "2026-12-01",
+      "title": "Mails dragged out of Outlook become pages too",
+      "detail": "A mail dragged out of Outlook for Mac did nothing: Outlook hands its mails over in a way of its own. Now it becomes a page, as one out of Apple Mail does."
+    },
     {
       "build": 400,
       "date": "2026-12-01",
@@ -234,18 +246,6 @@
       "date": "2026-11-11",
       "title": "A Confluence import that looks like Confluence",
       "detail": "Import Confluence export… now keeps what Confluence draws in the browser: the page trees and child page lists, tables of contents, recent updates, version history and file lists. Coloured text keeps its colour, a row's own header is bold, and a price like $5 / $30 stays text."
-    },
-    {
-      "build": 353,
-      "date": "2026-11-10",
-      "title": "Calmer marks for commented words",
-      "detail": "Words with a comment now sit on a soft grey pill instead of an amber line. The words of the comment you have open get a slightly stronger grey."
-    },
-    {
-      "build": 352,
-      "date": "2026-11-10",
-      "title": "Comments: jump to the words, and @ to mention",
-      "detail": "Click a comment in the Comments window, and the page goes to the words it is about, with them selected. Typing @ in a comment or a reply opens the same list of people as in the page; pick one with the mouse or Enter."
     }
   ]
 }
