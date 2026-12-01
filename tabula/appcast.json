@@ -1,12 +1,30 @@
 {
   "app": "tabula",
-  "build": 770,
-  "commit": "cb996c2",
-  "url": "https://github.com/kedavra-code/releases/releases/download/tabula-770/tabula.dmg",
-  "sha256": "6586dd1e3c60727461ec17b09976bfeb3502f2ebd29a5554d1015576c5e79f31",
+  "build": 773,
+  "commit": "6dca3a7",
+  "url": "https://github.com/kedavra-code/releases/releases/download/tabula-773/tabula.dmg",
+  "sha256": "8a941e376ccfd258eee8aab37c1f6ff6e9f0b2846dfa9153d964f83b6762090a",
   "minimumSystemVersion": "26.0",
-  "notes": "One gold border on the field you type in",
+  "notes": "Drag a mail again after you deleted its task\nOne task for a meeting of a series\nDrag a mail from Outlook",
   "entries": [
+    {
+      "build": 773,
+      "date": "2026-12-01",
+      "title": "Drag a mail again after you deleted its task",
+      "detail": "Drag a mail onto tabula whose task you deleted, and it becomes a new task. tabula said before that the mail was a task already. A mail you flagged stays away once you delete its task."
+    },
+    {
+      "build": 772,
+      "date": "2026-12-01",
+      "title": "One task for a meeting of a series",
+      "detail": "Drag a meeting of a series from Outlook's calendar onto tabula's window and it becomes one task, for the day of the meeting you dragged. It made a task for every meeting in Outlook's file before. If tabula cannot tell which meeting it is, the task has no start date and tabula says so."
+    },
+    {
+      "build": 771,
+      "date": "2026-12-01",
+      "title": "Drag a mail from Outlook",
+      "detail": "Drag a mail from Outlook onto tabula's window and it becomes a task, as one from Apple Mail does. It needs Mail integration on in Settings › Mac app. The link in the task opens the mail in Apple Mail. If a drop gives no mail, tabula says so."
+    },
     {
       "build": 770,
       "date": "2026-11-24",
@@ -228,24 +246,6 @@
       "date": "2026-11-02",
       "title": "Brain knows your goals",
       "detail": "Brain, the assistant in the search bar, now sees the quarter's objectives and key results. Ask it to make an objective or a key result, check in with a reading and how confident you are, tie a task to a key result or put it into an epic, or tell you about a quarter. Ask it to review your OKRs and it says what to change, such as a key result that counts output instead of an outcome, and changes nothing unless you ask. Goals are not in Undo, so it makes them only when you ask."
-    },
-    {
-      "build": 691,
-      "date": "2026-11-02",
-      "title": "Closing a quarter",
-      "detail": "Close the quarter, on the Goals page, scores each key result from 0 to 1, proposed from how far it got; says how each objective went and what you learnt; and carries what is unfinished into the next quarter as a draft, with your open tasks that served it. A stretch counts as reached at 0.7. Afterwards each goal shows its score and what was learnt, and a score can still be changed in its window."
-    },
-    {
-      "build": 685,
-      "date": "2026-11-02",
-      "title": "Roadmap",
-      "detail": "The Goals page shows Objectives or Roadmap. The roadmap draws the quarter's epics as bars across its weeks, from the first date among an epic and its tasks to the last, under the objective whose key result the epic serves; an epic tied to no objective of the quarter shows below when its dates fall in it. The done share of an epic's tasks is filled, a line marks today, and pressing an epic opens it."
-    },
-    {
-      "build": 684,
-      "date": "2026-11-02",
-      "title": "Reports",
-      "detail": "Reports, on the Goals page, shows the last 12 weeks: how many tasks got done each week, done and archived ones by the day they were done, and how long tasks took from their first move to Doing to Done, the median of each week. Three figures lead: done this week, done a week on average, and the time in progress. Point at a week, or tab to it, for its numbers; As a table lists them all. The time in progress needs the task history, so it starts the day that history does, and only signed in."
     }
   ]
 }
