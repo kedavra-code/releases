@@ -1,12 +1,18 @@
 {
   "app": "folia",
-  "build": 399,
-  "commit": "28c811d",
-  "url": "https://github.com/kedavra-code/releases/releases/download/folia-399/folia.dmg",
-  "sha256": "f27d82dd0f16479d9628d7b5402fa3e6c6716c9eeb58b192dd626f28c47da3c2",
+  "build": 401,
+  "commit": "d4d8236",
+  "url": "https://github.com/kedavra-code/releases/releases/download/folia-401/folia.dmg",
+  "sha256": "34870ff33ef1375a1b12c0180a840dc58b9ac084826a6131b3ed8e944e2eee18",
   "minimumSystemVersion": "26.0",
-  "notes": "The 6 dots select a fold-out section when it is open too\nThe 6 dots select a folded heading with all its content\nA folded heading copies with what it hides",
+  "notes": "Drag a mail into folia: it becomes a page",
   "entries": [
+    {
+      "build": 400,
+      "date": "2026-12-01",
+      "title": "Drag a mail into folia: it becomes a page",
+      "detail": "Drag a mail out of Outlook or Apple Mail, or its file out of the Finder, onto a section or anywhere in the window. The page has the day and the subject as its title, who wrote it and when, its text, and its pictures and files. Pictures from the web are left out. A page goes to everyone who shares the notebook, so keep confidential mail out of shared notebooks."
+    },
     {
       "build": 399,
       "date": "2026-11-27",
@@ -240,12 +246,6 @@
       "date": "2026-11-10",
       "title": "Comments: jump to the words, and @ to mention",
       "detail": "Click a comment in the Comments window, and the page goes to the words it is about, with them selected. Typing @ in a comment or a reply opens the same list of people as in the page; pick one with the mouse or Enter."
-    },
-    {
-      "build": 351,
-      "date": "2026-11-10",
-      "title": "All side windows the same width",
-      "detail": "Comments on the right is now as wide as Meetings, Outline and History, so the page keeps the same room whichever side window is open."
     }
   ]
 }
