@@ -1,12 +1,18 @@
 {
   "app": "folia",
-  "build": 410,
-  "commit": "5f76995",
-  "url": "https://github.com/kedavra-code/releases/releases/download/folia-410/folia.dmg",
-  "sha256": "1bf3f5925faa5e83ed44e7f962a8731ad91d02afd2d21f326ff4c6139b2b7d67",
+  "build": 412,
+  "commit": "9a3e422",
+  "url": "https://github.com/kedavra-code/releases/releases/download/folia-412/folia.dmg",
+  "sha256": "abe2aaf458b6f029b4c01510ddccc97d0210a3eae66bab7d8e51b081ee1af48e",
   "minimumSystemVersion": "26.0",
-  "notes": "Small fixes and improvements.",
+  "notes": "A mail conversation shows every mail, one below the other",
   "entries": [
+    {
+      "build": 412,
+      "date": "2026-12-02",
+      "title": "A mail conversation shows every mail, one below the other",
+      "detail": "Drag a mail that answers others into folia: each mail stands below a thin line, with its From, Sent, To and Subject, and nothing is indented or folded. Mails from Apple Mail and Gmail show only From and Sent, as they hold nothing more of the earlier mails."
+    },
     {
       "build": 409,
       "date": "2026-12-01",
@@ -240,12 +246,6 @@
       "date": "2026-11-11",
       "title": "A new page opens at once, also after an import",
       "detail": "A page that folia opened while it was still saving it could say \"No access to this page\" until a reload, for example the home page right after a Confluence import. folia now asks again a second later and opens it."
-    },
-    {
-      "build": 354,
-      "date": "2026-11-11",
-      "title": "A Confluence import that looks like Confluence",
-      "detail": "Import Confluence export… now keeps what Confluence draws in the browser: the page trees and child page lists, tables of contents, recent updates, version history and file lists. Coloured text keeps its colour, a row's own header is bold, and a price like $5 / $30 stays text."
     }
   ]
 }
