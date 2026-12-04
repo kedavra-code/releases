@@ -1,12 +1,24 @@
 {
   "app": "tabula",
-  "build": 775,
-  "commit": "9455956",
-  "url": "https://github.com/kedavra-code/releases/releases/download/tabula-775/tabula.dmg",
-  "sha256": "ac4d3d0bbfec85afdc1f4cfe7910292e965911512e14d995c9a2eef14bcaf10f",
+  "build": 777,
+  "commit": "606dd13",
+  "url": "https://github.com/kedavra-code/releases/releases/download/tabula-777/tabula.dmg",
+  "sha256": "3828959d1203535b618e904841a6bcc3d7ef216d53d80e1bf6b78c1c0085aa10",
   "minimumSystemVersion": "26.0",
-  "notes": "Filter by objective and key result, and open a key result's archive\nA key result's row on the board counts its archived tasks",
+  "notes": "The archived link under a ticked Objective or Key result filter\nSwimlanes by objective",
   "entries": [
+    {
+      "build": 777,
+      "date": "2026-12-04",
+      "title": "The archived link under a ticked Objective or Key result filter",
+      "detail": "Tick an objective or a key result in its filter, and the line under the filter buttons shows how many of its tasks are archived, such as `2 archived`. Press it to see them."
+    },
+    {
+      "build": 776,
+      "date": "2026-12-04",
+      "title": "Swimlanes by objective",
+      "detail": "Swimlanes › Objective gives each objective of this quarter a row, with the tasks of its key results. Its `2 archived` link opens that objective's archive. A card cannot be dropped on another objective's row, because tabula cannot know which key result it should serve: use the Key result rows for that. A long row name now ends in … on a phone, so its count and link stay on screen."
+    },
     {
       "build": 775,
       "date": "2026-12-04",
@@ -234,18 +246,6 @@
       "date": "2026-11-02",
       "title": "Select, Review and a bell in the header; Views as a filter · Brain is one panel, with your earlier questions in it",
       "detail": "Select, Review and a bell in the header; Views as a filter: Every header button now has the look of New task: a soft amber box that lights up when you point at it and turns full amber while it is on. Undo and Redo stand beside the name, then New task. Select, Review (with the number of tasks waiting) and a bell for For you (with what is unread) moved from under the filters into the header. Views is the last filter button now, after Swimlanes, and opens a menu like the others to open, save or delete a view. The filter buttons are narrower, and each menu is exactly as wide as its button. On a phone the header has a row of its own for the tools, so task details is back there. Brain is one panel, with your earlier questions in it: The conversation window and the microphone are gone. Brain's panel under the search field now holds the whole conversation: your earlier questions stand above the newest, one line each, and a press opens one again with its reply and what it changed. Start over, the circling arrow in the panel's head, begins a new conversation. Settings › Brain › Open opens the panel with the field ready for your question."
-    },
-    {
-      "build": 699,
-      "date": "2026-11-02",
-      "title": "Brain answers in a panel under the search field",
-      "detail": "Brain's reply no longer squeezes into the search field. It drops down in a panel underneath, with its paragraphs and lists, and a task code in it opens the task. Under the reply, What it changed lists each change, and Undo takes back what the reply did to your tasks. The panel stays while you type your answer, and goes on Escape, a press outside it or ×."
-    },
-    {
-      "build": 698,
-      "date": "2026-11-02",
-      "title": "Set a key result on many tasks at once",
-      "detail": "Select now has a Key result menu after Epic, once you have key results. It lists the ones you are on, under their objective, and No key result. A task someone else owns keeps the key result its owner chose, and the message names it. One Undo takes it all back."
     }
   ]
 }
