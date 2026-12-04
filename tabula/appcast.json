@@ -1,12 +1,24 @@
 {
   "app": "tabula",
-  "build": 773,
-  "commit": "6dca3a7",
-  "url": "https://github.com/kedavra-code/releases/releases/download/tabula-773/tabula.dmg",
-  "sha256": "8a941e376ccfd258eee8aab37c1f6ff6e9f0b2846dfa9153d964f83b6762090a",
+  "build": 775,
+  "commit": "9455956",
+  "url": "https://github.com/kedavra-code/releases/releases/download/tabula-775/tabula.dmg",
+  "sha256": "ac4d3d0bbfec85afdc1f4cfe7910292e965911512e14d995c9a2eef14bcaf10f",
   "minimumSystemVersion": "26.0",
-  "notes": "Drag a mail again after you deleted its task\nOne task for a meeting of a series\nDrag a mail from Outlook",
+  "notes": "Filter by objective and key result, and open a key result's archive\nA key result's row on the board counts its archived tasks",
   "entries": [
+    {
+      "build": 775,
+      "date": "2026-12-04",
+      "title": "Filter by objective and key result, and open a key result's archive",
+      "detail": "Two new filter buttons after Epic: Objective and Key result. They keep the tasks that serve what you tick, also through an epic. On the board, `2 archived` on a key result's row is now a link: it shows that key result's archived tasks."
+    },
+    {
+      "build": 774,
+      "date": "2026-12-04",
+      "title": "A key result's row on the board counts its archived tasks",
+      "detail": "With Swimlanes › Key result, each key result's row now says how many of its tasks are archived, such as `3 archived`. The board shows no archived card, so they were easy to miss. Goals still counts them as done."
+    },
     {
       "build": 773,
       "date": "2026-12-01",
@@ -234,18 +246,6 @@
       "date": "2026-11-02",
       "title": "Set a key result on many tasks at once",
       "detail": "Select now has a Key result menu after Epic, once you have key results. It lists the ones you are on, under their objective, and No key result. A task someone else owns keeps the key result its owner chose, and the message names it. One Undo takes it all back."
-    },
-    {
-      "build": 697,
-      "date": "2026-11-02",
-      "title": "Your goals are in the backups",
-      "detail": "The daily backup, Back up now and the backup file from Export now hold your objectives and key results, with their check-ins. Restoring one puts your goals back as they were, brings back one you removed, and removes those made since. Goals are not in Undo, so tabula backs up your goals as they are now before a restore changes them."
-    },
-    {
-      "build": 692,
-      "date": "2026-11-02",
-      "title": "Brain knows your goals",
-      "detail": "Brain, the assistant in the search bar, now sees the quarter's objectives and key results. Ask it to make an objective or a key result, check in with a reading and how confident you are, tie a task to a key result or put it into an epic, or tell you about a quarter. Ask it to review your OKRs and it says what to change, such as a key result that counts output instead of an outcome, and changes nothing unless you ask. Goals are not in Undo, so it makes them only when you ask."
     }
   ]
 }
