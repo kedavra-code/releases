@@ -1,12 +1,18 @@
 {
   "app": "scripta",
-  "build": 235,
-  "commit": "4c00262",
-  "url": "https://github.com/kedavra-code/releases/releases/download/scripta-235/scripta.dmg",
-  "sha256": "18581b35ef54fa8c4d6bae56224fe2e250285f2f1814f7c609c258fe8d0e3c21",
+  "build": 236,
+  "commit": "803bb0b",
+  "url": "https://github.com/kedavra-code/releases/releases/download/scripta-236/scripta.dmg",
+  "sha256": "537c48db54391bcf7c0f7f15444c8aeae8136f782db3ceef06b80ec9ff496be9",
   "minimumSystemVersion": "26.0",
-  "notes": "Take a wrong voice out of a person\nLong meetings get longer summaries",
+  "notes": "A reminder when a meeting should end",
   "entries": [
+    {
+      "build": 236,
+      "date": "2026-12-04",
+      "title": "A reminder when a meeting should end",
+      "detail": "At a meeting's planned end — its calendar event's, or after an hour without one — scripta reminds you that it is still recording: Stop, +15 min or +30 min. With no answer it warns you once more and stops by itself 15 minutes after the end; Resume records further if it stopped too early. When your next calendar meeting begins, scripta offers to record that one instead. The same buttons are in the window and in the menu-bar menu."
+    },
     {
       "build": 235,
       "date": "2026-11-27",
@@ -240,12 +246,6 @@
       "date": "2026-10-14",
       "title": "Only real microphones in the Microphone menu",
       "detail": "The menu no longer lists Microsoft Teams Audio or other virtual devices that apps install. They carry an app's sound, never your voice: picked by mistake, your words would be missing from the meeting."
-    },
-    {
-      "build": 137,
-      "date": "2026-10-14",
-      "title": "Choose the microphone when you record",
-      "detail": "The Record sheet has the Microphone menu of Settings › General. It is the same choice: pick one in either place and the other shows it. As before, every start of scripta begins with the Mac's own microphone."
     }
   ]
 }
