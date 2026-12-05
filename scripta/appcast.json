@@ -1,12 +1,18 @@
 {
   "app": "scripta",
-  "build": 236,
-  "commit": "803bb0b",
-  "url": "https://github.com/kedavra-code/releases/releases/download/scripta-236/scripta.dmg",
-  "sha256": "537c48db54391bcf7c0f7f15444c8aeae8136f782db3ceef06b80ec9ff496be9",
+  "build": 238,
+  "commit": "fe182cc",
+  "url": "https://github.com/kedavra-code/releases/releases/download/scripta-238/scripta.dmg",
+  "sha256": "376e404d24ec6b48d479e4c1bdab974682c96e222bfb7c84f51003904128d581",
   "minimumSystemVersion": "26.0",
-  "notes": "A reminder when a meeting should end",
+  "notes": "Sign in to Claude Code from Settings",
   "entries": [
+    {
+      "build": 237,
+      "date": "2026-12-05",
+      "title": "Sign in to Claude Code from Settings",
+      "detail": "With the brain \"Claude, on your Claude plan\", Settings › Brain shows a Sign In… button when Claude Code is not signed in. It opens claude.ai in your browser; sign in there, and the row says \"Signed in\". You no longer need Terminal for it."
+    },
     {
       "build": 236,
       "date": "2026-12-04",
@@ -240,12 +246,6 @@
       "date": "2026-10-15",
       "title": "A Dock icon, and a choice where scripta shows itself",
       "detail": "scripta now has an icon in the Dock as well as in the menu bar. Settings › General › Show scripta in chooses: the menu bar and the Dock, the menu bar alone as before, or the Dock alone. A click on the Dock icon opens the meetings window, and its menu holds the menu bar menu's items."
-    },
-    {
-      "build": 138,
-      "date": "2026-10-14",
-      "title": "Only real microphones in the Microphone menu",
-      "detail": "The menu no longer lists Microsoft Teams Audio or other virtual devices that apps install. They carry an app's sound, never your voice: picked by mistake, your words would be missing from the meeting."
     }
   ]
 }
