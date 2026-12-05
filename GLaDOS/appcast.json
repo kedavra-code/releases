@@ -1,12 +1,24 @@
 {
   "app": "GLaDOS",
-  "build": 546,
-  "commit": "fabf4a0",
-  "url": "https://github.com/kedavra-code/releases/releases/download/GLaDOS-546/GLaDOS.dmg",
-  "sha256": "d8bb46611914ab98ee19024ec16a14a4448c6615c6f487daf2cd097e7875d1fd",
+  "build": 551,
+  "commit": "7cbd907",
+  "url": "https://github.com/kedavra-code/releases/releases/download/GLaDOS-551/GLaDOS.dmg",
+  "sha256": "8e254c4a8f5bb727f08ce33828e6c6980499976d6ead3ada4b6a340c5365f8fa",
   "minimumSystemVersion": "26.0",
-  "notes": "No crash when the Mac wakes on a cable",
+  "notes": "Claude Code: \"Signed in\", without a plan's name\nSign in to Claude Code from Settings",
   "entries": [
+    {
+      "build": 551,
+      "date": "2026-12-05",
+      "title": "Claude Code: \"Signed in\", without a plan's name",
+      "detail": "Settings › Brain says only \"Signed in\" beside Claude Code. It named the plan that Claude Code reports, and that name can be wrong: it said Max for an Ultra plan."
+    },
+    {
+      "build": 550,
+      "date": "2026-12-05",
+      "title": "Sign in to Claude Code from Settings",
+      "detail": "With the brain \"Claude, on your Claude plan\", Settings › Brain shows a Sign In… button when Claude Code is not signed in. It opens claude.ai in your browser; sign in there, and the row says \"Signed in\". You no longer need Terminal for it."
+    },
     {
       "build": 544,
       "date": "2026-11-19",
@@ -234,18 +246,6 @@
       "date": "2026-10-25",
       "title": "A new icon, in the style of your other apps",
       "detail": "The app icon and the disk icon are the split eye again, drawn as murmur, scripta, unus, j4k, folia and specula are: round bars and dots on white. J.A.R.V.I.S.'s rings are on the left, her waveform on the right. The eye in the menu bar has not changed."
-    },
-    {
-      "build": 400,
-      "date": "2026-10-25",
-      "title": "Your AirPods keep their music when she quits",
-      "detail": "Quitting or updating GLaDOS while she is powered down no longer switches AirPods to call mode for a moment. That switch could leave a paused video in Chrome without sound."
-    },
-    {
-      "build": 395,
-      "date": "2026-10-25",
-      "title": "Check for Updates in the app menu",
-      "detail": "The GLaDOS menu, at the left of the menu bar, has Check for Updates… under Settings…, in the same order as the menu bar icon's menu."
     }
   ]
 }
