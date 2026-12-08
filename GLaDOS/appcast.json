@@ -1,12 +1,36 @@
 {
   "app": "GLaDOS",
-  "build": 551,
-  "commit": "7cbd907",
-  "url": "https://github.com/kedavra-code/releases/releases/download/GLaDOS-551/GLaDOS.dmg",
-  "sha256": "8e254c4a8f5bb727f08ce33828e6c6980499976d6ead3ada4b6a340c5365f8fa",
+  "build": 561,
+  "commit": "98fc980",
+  "url": "https://github.com/kedavra-code/releases/releases/download/GLaDOS-561/GLaDOS.dmg",
+  "sha256": "7ee6eb4820399159dfd99b80109a9e4a5038d83e3235f8183134b223320d4efe",
   "minimumSystemVersion": "26.0",
-  "notes": "Claude Code: \"Signed in\", without a plan's name\nSign in to Claude Code from Settings",
+  "notes": "A discussion alone, in chapters too\nlumina's film strip, as a choice\nKokoro: another English voice for her, in moonlight\nOnly obey me is gone",
   "entries": [
+    {
+      "build": 561,
+      "date": "2026-12-08",
+      "title": "A discussion alone, in chapters too",
+      "detail": "With J.A.R.V.I.S. switched off, ask GLaDOS to discuss something and she holds the discussion alone: eight lines, or four in a short one, or eight a chapter in chapters, every line hers and spoken to you. Stop it and carry it on as before. J.A.R.V.I.S. alone does the same."
+    },
+    {
+      "build": 560,
+      "date": "2026-12-08",
+      "title": "lumina's film strip, as a choice",
+      "detail": "Settings › General › Film transcript picks GLaDOS's own strip of old film or lumina's: bigger letters, ten across, the words written line by line from the top without end, a glowing double line above and below, no grain and no scratches. It takes her moonlight with Kokoro, as her own strip does."
+    },
+    {
+      "build": 559,
+      "date": "2026-12-08",
+      "title": "Kokoro: another English voice for her, in moonlight",
+      "detail": "Settings › Voice has Kokoro (Lewis), a British man's voice, as a choice for her English. Download it once (350 MB), then set \"Her English voice\" to Kokoro. While Kokoro speaks, her eye and her film strip are moonlight, silver-white. In German she keeps her own voice and her amber."
+    },
+    {
+      "build": 558,
+      "date": "2026-12-08",
+      "title": "Only obey me is gone",
+      "detail": "The voice check is no longer in Settings › Voice: she obeys every voice again. This update deletes your voice print from the keychain and the voice check's 21 MB of models."
+    },
     {
       "build": 551,
       "date": "2026-12-05",
@@ -222,30 +246,6 @@
       "date": "2026-10-28",
       "title": "Settings, About and What's New in the family's style",
       "detail": "Settings, About and What's New follow the folia style guide now, like the rest of the family. Each setting sits on a soft card with its note under it, switches are amber when on, and buttons have a thin frame. About and What's New have a head, a body and a foot with the buttons on the right."
-    },
-    {
-      "build": 416,
-      "date": "2026-10-27",
-      "title": "Docs opens the manual inside GLaDOS",
-      "detail": "About GLaDOS › Docs now shows the GLaDOS Field Manual in a window of GLaDOS's own, from the copy GLaDOS carries. It needs no claude.ai account and no internet, so anyone who has GLaDOS can read it. A link to the web in the manual opens in your browser."
-    },
-    {
-      "build": 415,
-      "date": "2026-10-27",
-      "title": "GLaDOS is a little larger",
-      "detail": "Her eye is five percent larger everywhere: small in her corner, big alone, and big beside J.A.R.V.I.S. He stays the same size. In the big views her lines can now reach a little past the edge of the screen when she speaks loudly."
-    },
-    {
-      "build": 407,
-      "date": "2026-10-25",
-      "title": "A new menu bar icon that moves for the one who speaks",
-      "detail": "The menu bar icon is the new app icon in one colour: J.A.R.V.I.S.'s ring, a dot and her three bars. It stands still, as before, and moves while one of them speaks: her bars while GLaDOS speaks, his ring while J.A.R.V.I.S. speaks. The dot looks toward the one who speaks."
-    },
-    {
-      "build": 406,
-      "date": "2026-10-25",
-      "title": "A new icon, in the style of your other apps",
-      "detail": "The app icon and the disk icon are the split eye again, drawn as murmur, scripta, unus, j4k, folia and specula are: round bars and dots on white. J.A.R.V.I.S.'s rings are on the left, her waveform on the right. The eye in the menu bar has not changed."
     }
   ]
 }
