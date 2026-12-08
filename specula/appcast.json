@@ -1,11 +1,11 @@
 {
   "app": "specula",
-  "build": 137,
-  "commit": "d111041",
-  "url": "https://github.com/kedavra-code/releases/releases/download/specula-137/specula.dmg",
-  "sha256": "ca8de1ec228481d56cb4ddaa7fc23149a2691002bdecaa648bb5d5d18b6727be",
+  "build": 138,
+  "commit": "76e8981",
+  "url": "https://github.com/kedavra-code/releases/releases/download/specula-138/specula.dmg",
+  "sha256": "a87340a37856cd13fcac0f756b0e2f8ded4c52e570b89a80d10b4c7a419bbaec",
   "minimumSystemVersion": "26.0",
-  "notes": "Only specula itself reads the vault\nAsk Claude stays inside the vault",
+  "notes": "Small fixes and improvements.",
   "entries": [
     {
       "build": 137,
