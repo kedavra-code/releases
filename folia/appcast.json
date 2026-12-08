@@ -1,12 +1,24 @@
 {
   "app": "folia",
-  "build": 412,
-  "commit": "9a3e422",
-  "url": "https://github.com/kedavra-code/releases/releases/download/folia-412/folia.dmg",
-  "sha256": "abe2aaf458b6f029b4c01510ddccc97d0210a3eae66bab7d8e51b081ee1af48e",
+  "build": 414,
+  "commit": "4bdbd84",
+  "url": "https://github.com/kedavra-code/releases/releases/download/folia-414/folia.dmg",
+  "sha256": "71ec8c3e10a8da49719b259cb37c854a8dfdae41cdb8b0031ab0b6a195a3dbf8",
   "minimumSystemVersion": "26.0",
-  "notes": "A mail conversation shows every mail, one below the other",
+  "notes": "Words copied from an alert paste as words\nA page keeps its undo list when you come back to it",
   "entries": [
+    {
+      "build": 414,
+      "date": "2026-12-08",
+      "title": "Words copied from an alert paste as words",
+      "detail": "Copy words from inside one line of an alert, a quote, a list, a table or a column, and paste them on an empty line: you get the words, not a new alert or list around them. Copy two lines or more, and the blocks come along as before. And the bar above an alert has No alert, which makes it plain text again; the Alert button does the same, now also in a list inside an alert."
+    },
+    {
+      "build": 413,
+      "date": "2026-12-07",
+      "title": "A page keeps its undo list when you come back to it",
+      "detail": "Leave a page and open it again: ⌘Z and ⇧⌘Z still reach what you changed before, for the ten pages you left last, while folia runs. With nothing to undo, ⌘Z does nothing; it no longer reaches the browser's own undo. After a reload or a new start, the list begins empty."
+    },
     {
       "build": 412,
       "date": "2026-12-02",
@@ -234,18 +246,6 @@
       "date": "2026-11-11",
       "title": "Columns in a page: one, two or three",
       "detail": "The toolbar has One column, Two columns and Three columns. Two or three put empty columns below the line you are on; in columns they change how many there are, and One column puts everything back on the page, nothing lost. On a narrow page the columns stand one below the other. A Confluence import now keeps the columns of a page, as on the space's home page. New tools: if you set up your toolbar yourself, add them in Settings › Toolbar."
-    },
-    {
-      "build": 356,
-      "date": "2026-11-11",
-      "title": "Document pictures in a Confluence import, with no extra step",
-      "detail": "In the Mac app, Import Confluence export… now draws the picture of each Word, PowerPoint or PDF page that Confluence shows, by itself, and puts it above the file, also in a table cell. No script to run first."
-    },
-    {
-      "build": 355,
-      "date": "2026-11-11",
-      "title": "A new page opens at once, also after an import",
-      "detail": "A page that folia opened while it was still saving it could say \"No access to this page\" until a reload, for example the home page right after a Confluence import. folia now asks again a second later and opens it."
     }
   ]
 }
