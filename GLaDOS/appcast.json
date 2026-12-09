@@ -1,12 +1,24 @@
 {
   "app": "GLaDOS",
-  "build": 562,
-  "commit": "13e2e28",
-  "url": "https://github.com/kedavra-code/releases/releases/download/GLaDOS-562/GLaDOS.dmg",
-  "sha256": "72c7b2051c83bb84b08661e0dbc981d99b3afe559c30e949145ec6c1b900ffce",
+  "build": 564,
+  "commit": "46ca0e6",
+  "url": "https://github.com/kedavra-code/releases/releases/download/GLaDOS-564/GLaDOS.dmg",
+  "sha256": "44f4259c889e6743c954d6978252f4b201d7335b469782ea9840bbab8964e05b",
   "minimumSystemVersion": "26.0",
-  "notes": "Updates install by themselves at the next start",
+  "notes": "Her white spot sits further out\nHer white spot moves",
   "entries": [
+    {
+      "build": 564,
+      "date": "2026-12-09",
+      "title": "Her white spot sits further out",
+      "detail": "The white reflection in her pupil goes round nearer the edge of the black, still inside it."
+    },
+    {
+      "build": 563,
+      "date": "2026-12-09",
+      "title": "Her white spot moves",
+      "detail": "The small white reflection in her pupil no longer stands still. It goes round the pupil with the white light that sweeps her iris, and it moves with her eye wherever she looks."
+    },
     {
       "build": 562,
       "date": "2026-12-09",
@@ -234,18 +246,6 @@
       "date": "2026-10-28",
       "title": "Armarium, a new tab in Settings",
       "detail": "Settings has a new tab, Armarium, for j4k and Cerebrum: their switches and the j4k sign-in moved there from Brain. “Only obey my voice” moved from Brain to Voice, and the Say Something test is gone. So the Brain tab fits on the screen again."
-    },
-    {
-      "build": 427,
-      "date": "2026-10-28",
-      "title": "Settings from Setup",
-      "detail": "The Setup window has a Settings button in its lower right corner, as murmur's has. It opens Settings, where the key, the voices and the switches are."
-    },
-    {
-      "build": 426,
-      "date": "2026-10-28",
-      "title": "Setup in the family's style",
-      "detail": "The Setup window follows the folia style guide now, like Settings and About. The checklist sits on one soft card, a row for each step, with a green tick for what is done and a green line when GLaDOS is ready."
     }
   ]
 }
