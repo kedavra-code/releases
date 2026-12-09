@@ -1,12 +1,18 @@
 {
   "app": "murmur",
-  "build": 222,
-  "commit": "164f7d1",
-  "url": "https://github.com/kedavra-code/releases/releases/download/murmur-222/murmur.dmg",
-  "sha256": "3bae801e718187ab206cfbd09390fc38a24f214db0ec45fc8d60fa834e97da4b",
+  "build": 225,
+  "commit": "37c3648",
+  "url": "https://github.com/kedavra-code/releases/releases/download/murmur-225/murmur.dmg",
+  "sha256": "a9c8a8939dcd410ea40d5102d7e32bcdef17b62b5025bf4d3616e03a977f6717",
   "minimumSystemVersion": "26.0",
-  "notes": "Small fixes and improvements.",
+  "notes": "Updates install by themselves at the next start",
   "entries": [
+    {
+      "build": 225,
+      "date": "2026-12-09",
+      "title": "Updates install by themselves at the next start",
+      "detail": "From the next update on, murmur downloads a new build quietly during its daily check. The next time murmur starts, for example when you log in, it puts the new build in place, starts again within a few seconds and shows what changed. Automatic updates in Settings turns this off. Check for Updates… still updates at once."
+    },
     {
       "build": 219,
       "date": "2026-11-08",
@@ -240,12 +246,6 @@
       "date": "2026-09-29",
       "title": "A correction keeps its own capitals",
       "detail": "A dictionary entry with a capital inside it, such as “ethOS”, is written exactly as you spelled it, also at the start of a sentence."
-    },
-    {
-      "build": 93,
-      "date": "2026-09-29",
-      "title": "Parakeet works on macOS 27.2",
-      "detail": "On macOS 27.2 murmur quit at the first dictation with the Parakeet engine. It dictates again."
     }
   ]
 }
