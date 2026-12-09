@@ -1,12 +1,18 @@
 {
   "app": "tabula",
-  "build": 778,
-  "commit": "d114505",
-  "url": "https://github.com/kedavra-code/releases/releases/download/tabula-778/tabula.dmg",
-  "sha256": "9a146d143570a7855aa4e94c8875d9add7dcea991bc4b6e2c23b8126e5c6675e",
+  "build": 779,
+  "commit": "5c293a9",
+  "url": "https://github.com/kedavra-code/releases/releases/download/tabula-779/tabula.dmg",
+  "sha256": "5fc9910602f9e4ddded45f7da7e820d440e2ac08c14f449171526c87204a97fd",
   "minimumSystemVersion": "26.0",
-  "notes": "Updates install by themselves at the next start",
+  "notes": "Task codes past T-999, and deleted tasks really go after 30 days",
   "entries": [
+    {
+      "build": 779,
+      "date": "2026-12-09",
+      "title": "Task codes past T-999, and deleted tasks really go after 30 days",
+      "detail": "Task codes do not stop at T-999: the next one is T-1000. A task that GLaDOS, scripta, folia, a mail or a hand-over made would have got T-001 a second time there; now it gets the right code too. Deleted tasks are now removed for good every night once they are older than 30 days. Until now they stayed in the database, unseen, and kept their codes."
+    },
     {
       "build": 778,
       "date": "2026-12-09",
@@ -240,12 +246,6 @@
       "date": "2026-11-02",
       "title": "Search and Ask Claude look like the header's buttons",
       "detail": "The magnifier and the sparkle at the left of the search field are now small soft-amber boxes, like New task and the other header buttons. The mode you are in, search or Ask Claude, is full amber."
-    },
-    {
-      "build": 705,
-      "date": "2026-11-02",
-      "title": "On the Goals page the header keeps every button",
-      "detail": "Select, Review and task details no longer disappear on the Goals page. They stay in their place, switched off, so nothing in the header moves when you switch between the board and your goals. A switched-off button keeps its outline but loses its fill and fades, the same as Undo when there is nothing to undo."
     }
   ]
 }
