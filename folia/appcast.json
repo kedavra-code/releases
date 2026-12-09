@@ -1,12 +1,30 @@
 {
   "app": "folia",
-  "build": 414,
-  "commit": "4bdbd84",
-  "url": "https://github.com/kedavra-code/releases/releases/download/folia-414/folia.dmg",
-  "sha256": "71ec8c3e10a8da49719b259cb37c854a8dfdae41cdb8b0031ab0b6a195a3dbf8",
+  "build": 417,
+  "commit": "c664b72",
+  "url": "https://github.com/kedavra-code/releases/releases/download/folia-417/folia.dmg",
+  "sha256": "931f45cf6c80cf4f220839257f66c08ed47b62f4e16fe3a8bf7aa16865c3334d",
   "minimumSystemVersion": "26.0",
-  "notes": "Words copied from an alert paste as words\nA page keeps its undo list when you come back to it",
+  "notes": "The choices above selected words have their names\nLine mark and Alert show their choices above selected words\nAlert and Line mark show their choices at once",
   "entries": [
+    {
+      "build": 417,
+      "date": "2026-12-09",
+      "title": "The choices above selected words have their names",
+      "detail": "Line mark and Alert above selected words show each choice with its dot and its name, as the bar above an alert does: Question, Important, Confidential, No mark; Note, Tip, Important, Warning, Caution, No alert. In an alert, the bar stands above the whole alert, so you can read its name, for example Tip."
+    },
+    {
+      "build": 416,
+      "date": "2026-12-09",
+      "title": "Line mark and Alert show their choices above selected words",
+      "detail": "In the bar above selected words, Line mark and Alert now show their choices side by side, as Font colour shows its colours: Question, Important, Confidential and No mark; Note, Tip, Important, Warning, Caution and No alert. One click sets it, and the words stay selected. In a list, the alert choices are grey. A bar too wide for the page now wraps onto a second line. Add them in Settings › Toolbar › Above a selection."
+    },
+    {
+      "build": 415,
+      "date": "2026-12-09",
+      "title": "Alert and Line mark show their choices at once",
+      "detail": "Select words and press Alert or Line mark: the bar with the alert kinds, or with Question, Important, Confidential and No mark, now shows at once. Before, it showed only after a click into the line. With words of several lines selected, Line mark still marks them all as a question and keeps them selected."
+    },
     {
       "build": 414,
       "date": "2026-12-08",
@@ -228,24 +246,6 @@
       "date": "2026-11-11",
       "title": "Fold and open a heading beside its words",
       "detail": "A click on the empty space right of a fold-out heading's words opens or folds it, and your cursor stays where it was. There the pointer turns into a hand and says Fold. A click on the words still lets you edit them."
-    },
-    {
-      "build": 359,
-      "date": "2026-11-11",
-      "title": "Fold-out headings open with a click on their words",
-      "detail": "A folded heading now opens when you click anywhere on it, not only on its arrow; the cursor goes there too. If you may only read the page, a click opens and folds it. A search hit or a comment inside a folded part opens that part by itself."
-    },
-    {
-      "build": 358,
-      "date": "2026-11-11",
-      "title": "Confluence tables and headings imported whole",
-      "detail": "A table whose row headers hold paragraphs no longer breaks apart into text with \"|\" signs, and a heading that starts with a line break or holds a table of contents stays one heading. Import the space again to get the fixed pages."
-    },
-    {
-      "build": 357,
-      "date": "2026-11-11",
-      "title": "Columns in a page: one, two or three",
-      "detail": "The toolbar has One column, Two columns and Three columns. Two or three put empty columns below the line you are on; in columns they change how many there are, and One column puts everything back on the page, nothing lost. On a narrow page the columns stand one below the other. A Confluence import now keeps the columns of a page, as on the space's home page. New tools: if you set up your toolbar yourself, add them in Settings › Toolbar."
     }
   ]
 }
