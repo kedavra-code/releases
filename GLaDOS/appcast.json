@@ -1,12 +1,18 @@
 {
   "app": "GLaDOS",
-  "build": 561,
-  "commit": "98fc980",
-  "url": "https://github.com/kedavra-code/releases/releases/download/GLaDOS-561/GLaDOS.dmg",
-  "sha256": "7ee6eb4820399159dfd99b80109a9e4a5038d83e3235f8183134b223320d4efe",
+  "build": 562,
+  "commit": "13e2e28",
+  "url": "https://github.com/kedavra-code/releases/releases/download/GLaDOS-562/GLaDOS.dmg",
+  "sha256": "72c7b2051c83bb84b08661e0dbc981d99b3afe559c30e949145ec6c1b900ffce",
   "minimumSystemVersion": "26.0",
-  "notes": "A discussion alone, in chapters too\nlumina's film strip, as a choice\nKokoro: another English voice for her, in moonlight\nOnly obey me is gone",
+  "notes": "Updates install by themselves at the next start",
   "entries": [
+    {
+      "build": 562,
+      "date": "2026-12-09",
+      "title": "Updates install by themselves at the next start",
+      "detail": "From the next update on, GLaDOS downloads a new build quietly during its daily check. The next time GLaDOS starts, for example when you log in, it puts the new build in place, starts again within a few seconds and shows what changed. Automatic updates in Settings turns this off. Check for Updates… still updates at once."
+    },
     {
       "build": 561,
       "date": "2026-12-08",
@@ -240,12 +246,6 @@
       "date": "2026-10-28",
       "title": "Setup in the family's style",
       "detail": "The Setup window follows the folia style guide now, like Settings and About. The checklist sits on one soft card, a row for each step, with a green tick for what is done and a green line when GLaDOS is ready."
-    },
-    {
-      "build": 424,
-      "date": "2026-10-28",
-      "title": "Settings, About and What's New in the family's style",
-      "detail": "Settings, About and What's New follow the folia style guide now, like the rest of the family. Each setting sits on a soft card with its note under it, switches are amber when on, and buttons have a thin frame. About and What's New have a head, a body and a foot with the buttons on the right."
     }
   ]
 }
