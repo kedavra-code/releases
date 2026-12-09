@@ -1,12 +1,18 @@
 {
   "app": "GLaDOS",
-  "build": 564,
-  "commit": "46ca0e6",
-  "url": "https://github.com/kedavra-code/releases/releases/download/GLaDOS-564/GLaDOS.dmg",
-  "sha256": "44f4259c889e6743c954d6978252f4b201d7335b469782ea9840bbab8964e05b",
+  "build": 565,
+  "commit": "74a36fc",
+  "url": "https://github.com/kedavra-code/releases/releases/download/GLaDOS-565/GLaDOS.dmg",
+  "sha256": "8e58e118b01630e88b096c0669ce4b8acf06dfd2b1a5b8052f3095be4c07244d",
   "minimumSystemVersion": "26.0",
-  "notes": "Her white spot sits further out\nHer white spot moves",
+  "notes": "She answers to Kokoro",
   "entries": [
+    {
+      "build": 565,
+      "date": "2026-12-09",
+      "title": "She answers to Kokoro",
+      "detail": "Call her Kokoro, as you call her GLaDOS: \"Kokoro, what time is it?\" goes to her, also with J.A.R.V.I.S. on, and \"Kokoro, stop\" stops her. In Settings › Voice the voice is called Kokoro."
+    },
     {
       "build": 564,
       "date": "2026-12-09",
@@ -240,12 +246,6 @@
       "date": "2026-10-28",
       "title": "Clearer names for the switches in Armarium",
       "detail": "In Settings › Armarium the switches are called “Let GLaDOS and J.A.R.V.I.S. read in j4k”, “Let GLaDOS and J.A.R.V.I.S. read in Cerebrum” and “Let GLaDOS and J.A.R.V.I.S. generate reports in Cerebrum”. They work as before."
-    },
-    {
-      "build": 431,
-      "date": "2026-10-28",
-      "title": "Armarium, a new tab in Settings",
-      "detail": "Settings has a new tab, Armarium, for j4k and Cerebrum: their switches and the j4k sign-in moved there from Brain. “Only obey my voice” moved from Brain to Voice, and the Say Something test is gone. So the Brain tab fits on the screen again."
     }
   ]
 }
