@@ -1,12 +1,18 @@
 {
   "app": "specula",
-  "build": 138,
-  "commit": "76e8981",
-  "url": "https://github.com/kedavra-code/releases/releases/download/specula-138/specula.dmg",
-  "sha256": "a87340a37856cd13fcac0f756b0e2f8ded4c52e570b89a80d10b4c7a419bbaec",
+  "build": 139,
+  "commit": "2b8f1a6",
+  "url": "https://github.com/kedavra-code/releases/releases/download/specula-139/specula.dmg",
+  "sha256": "82b775fc52138914567658c9496a6462382fd0d2c987433580e1bf5cfbdfd3e4",
   "minimumSystemVersion": "26.0",
-  "notes": "Small fixes and improvements.",
+  "notes": "Updates install by themselves at the next start",
   "entries": [
+    {
+      "build": 139,
+      "date": "2026-12-09",
+      "title": "Updates install by themselves at the next start",
+      "detail": "From the next update on, specula downloads a new build quietly during its daily check. The next time specula starts, for example when you log in, it puts the new build in place, starts again within a few seconds and shows what changed. Automatic updates in Settings turns this off. Check for Updates… still updates at once."
+    },
     {
       "build": 137,
       "date": "2026-11-14",
@@ -240,12 +246,6 @@
       "date": "2026-11-02",
       "title": "Reports looks the same way",
       "detail": "The Reports button at the end of the search bar is a soft amber square too. It is full amber while the Reports window is open."
-    },
-    {
-      "build": 72,
-      "date": "2026-11-02",
-      "title": "Search and Ask look the same way",
-      "detail": "The Search and Ask buttons in the search bar are soft amber squares too, like the header's. The lit one is full amber."
     }
   ]
 }
