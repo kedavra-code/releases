@@ -1,12 +1,18 @@
 {
   "app": "unus",
-  "build": 237,
-  "commit": "cdb2135",
-  "url": "https://github.com/kedavra-code/releases/releases/download/unus-237/unus.dmg",
-  "sha256": "eb42e52b8945bc2b3aa827fc0b39c0c5921ce40468140f1588b6b22ffffa0188",
+  "build": 238,
+  "commit": "b3248ef",
+  "url": "https://github.com/kedavra-code/releases/releases/download/unus-238/unus.dmg",
+  "sha256": "9c386f984d1409eb1fedd6c13307dfdd80ccef8cfb1d579811b93a2c86f3a9ed",
   "minimumSystemVersion": "26.0",
-  "notes": "Small fixes and improvements.",
+  "notes": "Updates install by themselves at the next start",
   "entries": [
+    {
+      "build": 238,
+      "date": "2026-12-09",
+      "title": "Updates install by themselves at the next start",
+      "detail": "From the next update on, unus downloads a new build quietly during its daily check. The next time unus starts, for example when you log in, it puts the new build in place, starts again within a few seconds and shows what changed. Automatic updates in Settings turns this off. Check for Updates… still updates at once."
+    },
     {
       "build": 235,
       "date": "2026-11-08",
