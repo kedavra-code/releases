@@ -1,12 +1,30 @@
 {
   "app": "folia",
-  "build": 417,
-  "commit": "c664b72",
-  "url": "https://github.com/kedavra-code/releases/releases/download/folia-417/folia.dmg",
-  "sha256": "931f45cf6c80cf4f220839257f66c08ed47b62f4e16fe3a8bf7aa16865c3334d",
+  "build": 420,
+  "commit": "782fec0",
+  "url": "https://github.com/kedavra-code/releases/releases/download/folia-420/folia.dmg",
+  "sha256": "fc66d317425e5e3edc79c4e8c3e0dda65f3ff783f0c99f97ba7273eea7aba09a",
   "minimumSystemVersion": "26.0",
-  "notes": "The choices above selected words have their names\nLine mark and Alert show their choices above selected words\nAlert and Line mark show their choices at once",
+  "notes": "Updates install by themselves at the next start\nA list button changes only the lines you select\nA list button changes the whole list, every level",
   "entries": [
+    {
+      "build": 420,
+      "date": "2026-12-09",
+      "title": "Updates install by themselves at the next start",
+      "detail": "From the next update on, folia downloads a new build quietly during its daily check. The next time folia starts, for example when you log in, it puts the new build in place, starts again within a few seconds and shows what changed. Automatic updates in Settings turns this off. Check for Updates… still updates at once."
+    },
+    {
+      "build": 419,
+      "date": "2026-12-09",
+      "title": "A list button changes only the lines you select",
+      "detail": "Pick a line with its 6 dots, or select some lines, and press Bullet list, Numbered list or Task list: only those lines change, with the lines under them. The rest of the list stays as it was. Change them back, and the list is one list again. With only the cursor in a list, the whole list changes, as before."
+    },
+    {
+      "build": 418,
+      "date": "2026-12-09",
+      "title": "A list button changes the whole list, every level",
+      "detail": "Put the cursor anywhere in a list with several levels and press Bullet list, Numbered list or Task list: every level changes at once. A list of mixed kinds becomes one kind. Selected words over several lists change them all. One ⌘Z takes it back. A list already all of that kind is taken away at the cursor's level, as before. The / menu does the same."
+    },
     {
       "build": 417,
       "date": "2026-12-09",
@@ -228,24 +246,6 @@
       "date": "2026-11-12",
       "title": "Hide the cursors of others on a page",
       "detail": "Settings › General › Others' cursors. Switched off, a page shows no cursor, name or selection of another person, and no faces beside its dates. They still write with you, and you still see what they write."
-    },
-    {
-      "build": 362,
-      "date": "2026-11-12",
-      "title": "Focus and Typewriter mode are buttons in the top bar again",
-      "detail": "They left Settings › General. Two buttons in the top bar switch them on and off, beside Page alone, and ⌘K still has them. If you had set up your top bar, folia adds the two once; Settings › Top bar moves or hides them."
-    },
-    {
-      "build": 361,
-      "date": "2026-11-12",
-      "title": "Tab indents a list item again everywhere",
-      "detail": "Some pages hold two lists right after each other that look like one. Tab in the first item of the second list did nothing and sent the cursor away. Now the two lists become one and the item goes under the item above it. Where an item cannot move, Tab keeps the cursor in the text."
-    },
-    {
-      "build": 360,
-      "date": "2026-11-11",
-      "title": "Fold and open a heading beside its words",
-      "detail": "A click on the empty space right of a fold-out heading's words opens or folds it, and your cursor stays where it was. There the pointer turns into a hand and says Fold. A click on the words still lets you edit them."
     }
   ]
 }
