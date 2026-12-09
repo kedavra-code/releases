@@ -1,12 +1,18 @@
 {
   "app": "scripta",
-  "build": 239,
-  "commit": "08984b1",
-  "url": "https://github.com/kedavra-code/releases/releases/download/scripta-239/scripta.dmg",
-  "sha256": "461811c561d9da4c0442a78c2fe4102cb3aabfc313d09688ee404ddf2962d65a",
+  "build": 240,
+  "commit": "09e677d",
+  "url": "https://github.com/kedavra-code/releases/releases/download/scripta-240/scripta.dmg",
+  "sha256": "41463de34a25adb6810915294eded72361e6bfa50e73ac2346a9815ca1b30b75",
   "minimumSystemVersion": "26.0",
-  "notes": "Whisper for the transcript you keep",
+  "notes": "Updates install by themselves at the next start",
   "entries": [
+    {
+      "build": 240,
+      "date": "2026-12-09",
+      "title": "Updates install by themselves at the next start",
+      "detail": "From the next update on, scripta downloads a new build quietly during its daily check. The next time scripta starts, for example when you log in, it puts the new build in place, starts again within a few seconds and shows what changed. Automatic updates in Settings turns this off. Check for Updates… still updates at once."
+    },
     {
       "build": 239,
       "date": "2026-12-08",
@@ -240,12 +246,6 @@
       "date": "2026-10-15",
       "title": "Minutes from a transcript Teams made",
       "detail": "Drop Teams' transcript on the window, or open it with Transcribe… — the .docx from \"Download transcript\", or the text copied from Teams' transcript pane saved as .rtf. scripta makes the meeting from it, names the voices as Teams did, and writes the minutes as for a recording. For an .rtf it first asks for the title and when the meeting began."
-    },
-    {
-      "build": 143,
-      "date": "2026-10-15",
-      "title": "Updates look the same in every app",
-      "detail": "Settings › General ends with Updates now, the same in all four apps: Check Now and an Automatic switch in one row, and under it what the last check found."
     }
   ]
 }
