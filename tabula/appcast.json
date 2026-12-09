@@ -1,12 +1,18 @@
 {
   "app": "tabula",
-  "build": 777,
-  "commit": "606dd13",
-  "url": "https://github.com/kedavra-code/releases/releases/download/tabula-777/tabula.dmg",
-  "sha256": "3828959d1203535b618e904841a6bcc3d7ef216d53d80e1bf6b78c1c0085aa10",
+  "build": 778,
+  "commit": "d114505",
+  "url": "https://github.com/kedavra-code/releases/releases/download/tabula-778/tabula.dmg",
+  "sha256": "9a146d143570a7855aa4e94c8875d9add7dcea991bc4b6e2c23b8126e5c6675e",
   "minimumSystemVersion": "26.0",
-  "notes": "The archived link under a ticked Objective or Key result filter\nSwimlanes by objective",
+  "notes": "Updates install by themselves at the next start",
   "entries": [
+    {
+      "build": 778,
+      "date": "2026-12-09",
+      "title": "Updates install by themselves at the next start",
+      "detail": "From the next update on, tabula downloads a new build quietly during its daily check. The next time tabula starts, for example when you log in, it puts the new build in place, starts again within a few seconds and shows what changed. Automatic updates in Settings turns this off. Check for Updates… still updates at once."
+    },
     {
       "build": 777,
       "date": "2026-12-04",
@@ -240,12 +246,6 @@
       "date": "2026-11-02",
       "title": "On the Goals page the header keeps every button",
       "detail": "Select, Review and task details no longer disappear on the Goals page. They stay in their place, switched off, so nothing in the header moves when you switch between the board and your goals. A switched-off button keeps its outline but loses its fill and fades, the same as Undo when there is nothing to undo."
-    },
-    {
-      "build": 700,
-      "date": "2026-11-02",
-      "title": "Select, Review and a bell in the header; Views as a filter · Brain is one panel, with your earlier questions in it",
-      "detail": "Select, Review and a bell in the header; Views as a filter: Every header button now has the look of New task: a soft amber box that lights up when you point at it and turns full amber while it is on. Undo and Redo stand beside the name, then New task. Select, Review (with the number of tasks waiting) and a bell for For you (with what is unread) moved from under the filters into the header. Views is the last filter button now, after Swimlanes, and opens a menu like the others to open, save or delete a view. The filter buttons are narrower, and each menu is exactly as wide as its button. On a phone the header has a row of its own for the tools, so task details is back there. Brain is one panel, with your earlier questions in it: The conversation window and the microphone are gone. Brain's panel under the search field now holds the whole conversation: your earlier questions stand above the newest, one line each, and a press opens one again with its reply and what it changed. Start over, the circling arrow in the panel's head, begins a new conversation. Settings › Brain › Open opens the panel with the field ready for your question."
     }
   ]
 }
