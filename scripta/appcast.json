@@ -1,12 +1,18 @@
 {
   "app": "scripta",
-  "build": 240,
-  "commit": "09e677d",
-  "url": "https://github.com/kedavra-code/releases/releases/download/scripta-240/scripta.dmg",
-  "sha256": "41463de34a25adb6810915294eded72361e6bfa50e73ac2346a9815ca1b30b75",
+  "build": 241,
+  "commit": "895ee0c",
+  "url": "https://github.com/kedavra-code/releases/releases/download/scripta-241/scripta.dmg",
+  "sha256": "6cf7a7ad989d67d40574c25641229adc94d8af5c4a154ec4aa40ba8a092dbb82",
   "minimumSystemVersion": "26.0",
-  "notes": "Updates install by themselves at the next start",
+  "notes": "A Teams transcript finds its meeting in the calendar again",
   "entries": [
+    {
+      "build": 241,
+      "date": "2026-12-10",
+      "title": "A Teams transcript finds its meeting in the calendar again",
+      "detail": "A transcript downloaded from Teams writes its start time in UTC. scripta read it as the time here, an hour early in winter. Then it found no calendar meeting at that hour, and the minutes went to a new page in folia, not to the page you prepared. Now the time is right, the meeting gets its calendar link, and the minutes go to its page. A stamp like \"-20261209_152947\" at the end of the name is no longer part of the title."
+    },
     {
       "build": 240,
       "date": "2026-12-09",
@@ -240,12 +246,6 @@
       "date": "2026-10-15",
       "title": "The call is recorded at the right speed with AirPods",
       "detail": "With AirPods (or another headset) in a call, the call's sound was recorded twice as fast and high, with gaps between. scripta now takes the speed from the device the sound comes through, also when it changes during the meeting."
-    },
-    {
-      "build": 144,
-      "date": "2026-10-15",
-      "title": "Minutes from a transcript Teams made",
-      "detail": "Drop Teams' transcript on the window, or open it with Transcribe… — the .docx from \"Download transcript\", or the text copied from Teams' transcript pane saved as .rtf. scripta makes the meeting from it, names the voices as Teams did, and writes the minutes as for a recording. For an .rtf it first asks for the title and when the meeting began."
     }
   ]
 }
