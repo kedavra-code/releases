@@ -1,12 +1,18 @@
 {
   "app": "tabula",
-  "build": 780,
-  "commit": "559981e",
-  "url": "https://github.com/kedavra-code/releases/releases/download/tabula-780/tabula.dmg",
-  "sha256": "2f41077173d64ed757dc21b0ac09cf8c76f7341392c19790824772b2b2fbc939",
+  "build": 781,
+  "commit": "fb2b62a",
+  "url": "https://github.com/kedavra-code/releases/releases/download/tabula-781/tabula.dmg",
+  "sha256": "159324d95ce4b036bb3b9db77436a72d1a608142549bfc24fed72c5ee0f8a8c4",
   "minimumSystemVersion": "26.0",
-  "notes": "A folia task comes to Review once",
+  "notes": "Links: a view to tie tasks to key results, epics and blockers",
   "entries": [
+    {
+      "build": 781,
+      "date": "2026-12-14",
+      "title": "Links: a view to tie tasks to key results, epics and blockers",
+      "detail": "The new button with the chain link shows your tasks beside three columns: Key results, Epics and Blocked by. Drag a task onto a row and it belongs there. Or press one or more tasks, then press rows; a press on a ticked row takes them off again. `No key result` and `No epic` show only the tasks that miss one. Type a name in the Epics column to make a new epic of the tasks you picked. Every change is one Undo. The button for goals is now called Show OKR Management."
+    },
     {
       "build": 780,
       "date": "2026-12-14",
@@ -240,12 +246,6 @@
       "date": "2026-11-03",
       "title": "An epic goes to Done only when its tasks have",
       "detail": "As a task with open subtasks cannot go to Done, an epic with an open task cannot either: finish, archive or delete its tasks first, and the app says so. It holds on the card, on the board, in the editor, in bulk edit, for Brain and for a tick in folia. In bulk edit an epic selected together with its open tasks goes to Done after them. A task in it that only another person can see is not counted."
-    },
-    {
-      "build": 709,
-      "date": "2026-11-02",
-      "title": "Brain sees what you see, and does more and 2 more",
-      "detail": "Brain sees what you see, and does more: Brain is told which board is on screen, its filters, the task open in its window (or the one you had open a moment ago, since pressing into Ask Claude closes it) and the tasks ticked in Select, so \"this task\" and \"these\" mean what you are looking at. It searches every task, done, archived and deleted ones too, and reads a task's comments, blockers and Activity, and the Reports figures. It can add, rename, remove, move and tick subtasks, write a comment, make a task wait for another, set a repeat, archive and restore, and open a task, a board, filters or a saved view when you ask to see something. One Undo still takes back what a reply changed in your tasks. On a phone all header buttons share one row: On a phone the header is the name, then every button on one line, then the search: Undo, Redo and New task, the tools, then the bell and Settings, 3px apart. On a narrow phone the boxes are a little smaller so all of them fit. The tools were spread across a row of their own. The row under the filters is centred: The small pills under the filter buttons now show their text in the middle, like the buttons above them. A count, when there is one, stays at the right edge."
     }
   ]
 }
