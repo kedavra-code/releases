@@ -1,12 +1,42 @@
 {
   "app": "tabula",
-  "build": 781,
-  "commit": "fb2b62a",
-  "url": "https://github.com/kedavra-code/releases/releases/download/tabula-781/tabula.dmg",
-  "sha256": "159324d95ce4b036bb3b9db77436a72d1a608142549bfc24fed72c5ee0f8a8c4",
+  "build": 787,
+  "commit": "7d70e4e",
+  "url": "https://github.com/kedavra-code/releases/releases/download/tabula-787/tabula.dmg",
+  "sha256": "8fe28d13fc0849fdc3f19796f91c34d46cf19a9307e8d4986c808cd66054630f",
   "minimumSystemVersion": "26.0",
-  "notes": "Links: a view to tie tasks to key results, epics and blockers",
+  "notes": "An x empties every search field\nPriority lists read Low, Medium, High\nSort objectives and key results by name\nLinks in subtasks and comments are gold\nShorter cards in the Maximum view",
   "entries": [
+    {
+      "build": 787,
+      "date": "2026-12-16",
+      "title": "An x empties every search field",
+      "detail": "While a search field holds text, an x stands at its right end. Press it and the field is empty again, with the cursor still in it. It is in the search fields of the Links view, in Part of, Blocked by and Key result in a task, and in Add someone when you share. The search in the top bar always had one."
+    },
+    {
+      "build": 786,
+      "date": "2026-12-16",
+      "title": "Priority lists read Low, Medium, High",
+      "detail": "Every list you pick a priority from now shows Low at the top and High at the bottom: the Priority field of a task, the Priority filter button and the Priority field of the bar you get with Select. Sorting has not changed: tasks with no priority come first, then High, Medium and Low, and the Priority swimlane rows keep that order too."
+    },
+    {
+      "build": 784,
+      "date": "2026-12-15",
+      "title": "Sort objectives and key results by name",
+      "detail": "The Goals page has a Sort button beside the fold button, as in folia. Sort by name A → Z or Z → A puts the quarter's objectives, and the key results of each, in title order and keeps it. Numbers count as numbers, so 2027-9 comes before 2027-10."
+    },
+    {
+      "build": 783,
+      "date": "2026-12-14",
+      "title": "Links in subtasks and comments are gold",
+      "detail": "A link in a subtask or a comment on a card has the same gold as a link in a description. Before, it was blue, or violet once you had opened it. A long link now breaks onto the next line; it pushed its box out of the card."
+    },
+    {
+      "build": 782,
+      "date": "2026-12-14",
+      "title": "Shorter cards in the Maximum view",
+      "detail": "A card in the Maximum view shows at most 10 lines of the description, 5 subtasks (the open ones first) and the 2 newest comments. `Show all` under the card says what is left out and opens that card in place; `Show less` folds it again. The open task shows everything now: a long description, subtask or comment is as tall as its text."
+    },
     {
       "build": 781,
       "date": "2026-12-14",
@@ -216,36 +246,6 @@
       "date": "2026-11-03",
       "title": "Settings › Armarium shows the Jira connection",
       "detail": "A new part of Settings, as in folia, for the admin: whether the Jira sync works, the last sync that worked and what it did, when the next one runs, how many goals come from Jira, and the last five runs, a failed one with its reason."
-    },
-    {
-      "build": 721,
-      "date": "2026-11-03",
-      "title": "A key result's Tasks link opens the board at its row",
-      "detail": "In Goals, Tasks beside Check in opens the board with a row per key result, as before, and now scrolls so that key result's row stands at the top."
-    },
-    {
-      "build": 719,
-      "date": "2026-11-03",
-      "title": "Goals can follow a Jira plan",
-      "detail": "A Jira Strategy is an Objective and an Initiative under it a Key Result; the Epics under an Initiative count as its work, beside the tasks that serve it, and are not made tasks. A synced goal shows its Jira key, which opens the issue. Goals already in tabula are linked by their number or title and keep their tabula names. The sync runs every 30 minutes on tabula's server and never writes to Jira."
-    },
-    {
-      "build": 718,
-      "date": "2026-11-03",
-      "title": "Blocked by stands right below Epic again",
-      "detail": "In the task window the order is now Subtasks, Epic, Blocked by, Key result, Comments: what the task is part of and what it waits for come first, then the key result it serves."
-    },
-    {
-      "build": 717,
-      "date": "2026-11-03",
-      "title": "Key result stands below Epic in the task window",
-      "detail": "In the task window, creating or editing, the Key result section now comes after Epic and before Blocked by. A task inside an epic serves its epic's key result, so the epic comes first."
-    },
-    {
-      "build": 715,
-      "date": "2026-11-03",
-      "title": "An epic goes to Done only when its tasks have",
-      "detail": "As a task with open subtasks cannot go to Done, an epic with an open task cannot either: finish, archive or delete its tasks first, and the app says so. It holds on the card, on the board, in the editor, in bulk edit, for Brain and for a tick in folia. In bulk edit an epic selected together with its open tasks goes to Done after them. A task in it that only another person can see is not counted."
     }
   ]
 }
