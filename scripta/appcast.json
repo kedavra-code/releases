@@ -1,12 +1,18 @@
 {
   "app": "scripta",
-  "build": 241,
-  "commit": "895ee0c",
-  "url": "https://github.com/kedavra-code/releases/releases/download/scripta-241/scripta.dmg",
-  "sha256": "6cf7a7ad989d67d40574c25641229adc94d8af5c4a154ec4aa40ba8a092dbb82",
+  "build": 242,
+  "commit": "7476899",
+  "url": "https://github.com/kedavra-code/releases/releases/download/scripta-242/scripta.dmg",
+  "sha256": "42ae597ae7f9a38c8189ae83ceb92715cf407f805f289f3218fdbbb770ea1580",
   "minimumSystemVersion": "26.0",
-  "notes": "A Teams transcript finds its meeting in the calendar again",
+  "notes": "Claude on your plan works with only the Claude app installed",
   "entries": [
+    {
+      "build": 242,
+      "date": "2026-12-16",
+      "title": "Claude on your plan works with only the Claude app installed",
+      "detail": "scripta looked for Claude Code only as the claude command. A Mac with only the Claude app had none, and Settings › Brain said \"Not installed on this Mac\". Now scripta also uses the copy of Claude Code that the Claude app keeps for itself. If it is not signed in yet, Sign In… in Settings › Brain signs it in."
+    },
     {
       "build": 241,
       "date": "2026-12-10",
@@ -240,12 +246,6 @@
       "date": "2026-10-15",
       "title": "No crash when two voices get one name",
       "detail": "scripta closed itself when a voice you had clicked was given a name another voice already had. Now the two become one person, as they should, and the transcript shows that person's words."
-    },
-    {
-      "build": 145,
-      "date": "2026-10-15",
-      "title": "The call is recorded at the right speed with AirPods",
-      "detail": "With AirPods (or another headset) in a call, the call's sound was recorded twice as fast and high, with gaps between. scripta now takes the speed from the device the sound comes through, also when it changes during the meeting."
     }
   ]
 }
