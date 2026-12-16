@@ -1,12 +1,18 @@
 {
   "app": "scripta",
-  "build": 242,
-  "commit": "7476899",
-  "url": "https://github.com/kedavra-code/releases/releases/download/scripta-242/scripta.dmg",
-  "sha256": "42ae597ae7f9a38c8189ae83ceb92715cf407f805f289f3218fdbbb770ea1580",
+  "build": 243,
+  "commit": "d90b257",
+  "url": "https://github.com/kedavra-code/releases/releases/download/scripta-243/scripta.dmg",
+  "sha256": "207f435f46daf8fb3a3cd70843d91b4082d6396f644437ef936d1460e5fe69ff",
   "minimumSystemVersion": "26.0",
-  "notes": "Claude on your plan works with only the Claude app installed",
+  "notes": "Whisper shows that it is working",
   "entries": [
+    {
+      "build": 243,
+      "date": "2026-12-16",
+      "title": "Whisper shows that it is working",
+      "detail": "With Whisper chosen, a long recording stood at \"Transcribing · 0 %\" until it was done, for minutes, and looked stuck. Now scripta says \"Preparing Whisper…\" while the model loads, which takes about a minute and longer after a macOS update, and the bar then moves as Whisper works through the recording. The words still appear at the end."
+    },
     {
       "build": 242,
       "date": "2026-12-16",
@@ -240,12 +246,6 @@
       "date": "2026-10-16",
       "title": "A recognised voice is checked again",
       "detail": "A name scripta gave a voice by itself early in a meeting could stay on the wrong voice, so two people shared one name. Now every name scripta gave by itself is checked again as the meeting goes on and when it stops. Names you typed are never changed."
-    },
-    {
-      "build": 146,
-      "date": "2026-10-15",
-      "title": "No crash when two voices get one name",
-      "detail": "scripta closed itself when a voice you had clicked was given a name another voice already had. Now the two become one person, as they should, and the transcript shows that person's words."
     }
   ]
 }
