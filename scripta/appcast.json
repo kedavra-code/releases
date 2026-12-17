@@ -1,12 +1,18 @@
 {
   "app": "scripta",
-  "build": 243,
-  "commit": "d90b257",
-  "url": "https://github.com/kedavra-code/releases/releases/download/scripta-243/scripta.dmg",
-  "sha256": "207f435f46daf8fb3a3cd70843d91b4082d6396f644437ef936d1460e5fe69ff",
+  "build": 244,
+  "commit": "76ab0ed",
+  "url": "https://github.com/kedavra-code/releases/releases/download/scripta-244/scripta.dmg",
+  "sha256": "c890b50d9648c183a84239f91cae66832a42f182301013e0cd587bab7ee31478",
   "minimumSystemVersion": "26.0",
-  "notes": "Whisper shows that it is working",
+  "notes": "scripta says when a Mac has too little memory for Qwen3",
   "entries": [
+    {
+      "build": 244,
+      "date": "2026-12-17",
+      "title": "scripta says when a Mac has too little memory for Qwen3",
+      "detail": "Qwen3 30B needs about 21 GB of the memory macOS lets the graphics use, so it does not run on a Mac with 24 GB. On such a Mac, Settings › Brain now says so on the Qwen3 row and offers no 17 GB download, and a meeting's Qwen3 button says why it cannot write. Macs with enough memory see no change."
+    },
     {
       "build": 243,
       "date": "2026-12-16",
@@ -240,12 +246,6 @@
       "date": "2026-10-16",
       "title": "Your tasks go to j4k",
       "detail": "Switch on \"Tasks to j4k\" in Settings › General and sign in to j4k. After a meeting, the tasks Claude's minutes give to you, and those they give to nobody, arrive in j4k's Review. A task of a voice you name later goes when you name it. Each task arrives once."
-    },
-    {
-      "build": 150,
-      "date": "2026-10-16",
-      "title": "A recognised voice is checked again",
-      "detail": "A name scripta gave a voice by itself early in a meeting could stay on the wrong voice, so two people shared one name. Now every name scripta gave by itself is checked again as the meeting goes on and when it stops. Names you typed are never changed."
     }
   ]
 }
