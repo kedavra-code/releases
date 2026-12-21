@@ -1,12 +1,24 @@
 {
   "app": "scripta",
-  "build": 244,
-  "commit": "76ab0ed",
-  "url": "https://github.com/kedavra-code/releases/releases/download/scripta-244/scripta.dmg",
-  "sha256": "c890b50d9648c183a84239f91cae66832a42f182301013e0cd587bab7ee31478",
+  "build": 246,
+  "commit": "0a82bb5",
+  "url": "https://github.com/kedavra-code/releases/releases/download/scripta-246/scripta.dmg",
+  "sha256": "f63e2d2be67214f84ed3a55d15eda93cb37abf5dbc5dcf6c272f91a9f8f17fb6",
   "minimumSystemVersion": "26.0",
-  "notes": "scripta says when a Mac has too little memory for Qwen3",
+  "notes": "Every installed model has its button on a meeting\nQwen4 35B can write the minutes on this Mac",
   "entries": [
+    {
+      "build": 246,
+      "date": "2026-12-21",
+      "title": "Every installed model has its button on a meeting",
+      "detail": "A meeting's Minutes now offers each model installed on this Mac, Qwen3 30B and Qwen4 35B, also when Claude writes the minutes after each meeting. Until now it offered only the model chosen in Settings, and that choice shows only with On this Mac as the brain. A model removed in Settings › Brain loses its button."
+    },
+    {
+      "build": 245,
+      "date": "2026-12-21",
+      "title": "Qwen4 35B can write the minutes on this Mac",
+      "detail": "Settings › Brain now offers Qwen4 35B beside Qwen3 30B, each in its own row to download or remove it. With On this Mac chosen as the brain, a second choice says which of the two writes. A meeting's button writes with the model chosen, and the other model's minutes stay with the meeting, one click away. Qwen4 is a 31.3 GB download and needs about 32 GB of the memory macOS lets the graphics use; a Mac with less is told so, as for Qwen3."
+    },
     {
       "build": 244,
       "date": "2026-12-17",
@@ -234,18 +246,6 @@
       "date": "2026-10-20",
       "title": "Short task titles in j4k",
       "detail": "A task sent to j4k now has a short title of a few words, written with the minutes. The whole task, as the minutes say it, is the first thing in its description."
-    },
-    {
-      "build": 152,
-      "date": "2026-10-16",
-      "title": "The local model's tasks to j4k",
-      "detail": "A meeting with only the local model's minutes now sends your tasks, and those of nobody, to j4k too. When a meeting has Claude's minutes as well, Claude's tasks go."
-    },
-    {
-      "build": 151,
-      "date": "2026-10-16",
-      "title": "Your tasks go to j4k",
-      "detail": "Switch on \"Tasks to j4k\" in Settings › General and sign in to j4k. After a meeting, the tasks Claude's minutes give to you, and those they give to nobody, arrive in j4k's Review. A task of a voice you name later goes when you name it. Each task arrives once."
     }
   ]
 }
