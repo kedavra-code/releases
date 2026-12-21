@@ -1,12 +1,18 @@
 {
   "app": "folia",
-  "build": 420,
-  "commit": "782fec0",
-  "url": "https://github.com/kedavra-code/releases/releases/download/folia-420/folia.dmg",
-  "sha256": "fc66d317425e5e3edc79c4e8c3e0dda65f3ff783f0c99f97ba7273eea7aba09a",
+  "build": 421,
+  "commit": "ab6eb49",
+  "url": "https://github.com/kedavra-code/releases/releases/download/folia-421/folia.dmg",
+  "sha256": "63fa2804a1cd60584ccbf52e46787b3669c6675605cfa9b0e62c69f1d8856c05",
   "minimumSystemVersion": "26.0",
-  "notes": "Updates install by themselves at the next start\nA list button changes only the lines you select\nA list button changes the whole list, every level",
+  "notes": "Each model’s minutes keep a heading of their own",
   "entries": [
+    {
+      "build": 421,
+      "date": "2026-12-21",
+      "title": "Each model’s minutes keep a heading of their own",
+      "detail": "scripta’s minutes now stand under “Minutes by scripta with” and the model that wrote them, for example Qwen3 30B or Claude Opus 5.5. Minutes by another model no longer replace them: each model has its own fold-out heading at the page’s end. Minutes by the same model still replace that model’s lines of last time. A page’s older heading “Minutes by scripta” gets the name of its model the next time scripta writes into the page. With Tasks to tabula on, the tasks of every model go there."
+    },
     {
       "build": 420,
       "date": "2026-12-09",
@@ -240,12 +246,6 @@
       "date": "2026-11-12",
       "title": "Link to page from the toolbar",
       "detail": "A new button beside Link types [[ for you, and the list of pages opens. Select words first, and the list shows the pages they name, or offers a new page of that name. If you had set up your toolbar, folia adds the button once; Settings › Toolbar moves or hides it."
-    },
-    {
-      "build": 363,
-      "date": "2026-11-12",
-      "title": "Hide the cursors of others on a page",
-      "detail": "Settings › General › Others' cursors. Switched off, a page shows no cursor, name or selection of another person, and no faces beside its dates. They still write with you, and you still see what they write."
     }
   ]
 }
