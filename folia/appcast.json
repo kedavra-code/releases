@@ -1,12 +1,18 @@
 {
   "app": "folia",
-  "build": 423,
-  "commit": "e458fbf",
-  "url": "https://github.com/kedavra-code/releases/releases/download/folia-423/folia.dmg",
-  "sha256": "6b048f94576ff08015ceeb0e68b5f79d8e1c128ddd3bfd2fdb770981f6827d1b",
+  "build": 424,
+  "commit": "244d1c4",
+  "url": "https://github.com/kedavra-code/releases/releases/download/folia-424/folia.dmg",
+  "sha256": "20e18a19986cba031a2135d0015637a9634575e2c9b0529064c7d1af64200fd3",
   "minimumSystemVersion": "26.0",
-  "notes": "Small fixes and improvements.",
+  "notes": "Settings moves like a window",
   "entries": [
+    {
+      "build": 424,
+      "date": "2026-12-21",
+      "title": "Settings moves like a window",
+      "detail": "Drag Settings by its top part, where its title stands, to move it out of the way. It stays in the window, so you can always drag it back. The next time you open Settings, it is in the middle again."
+    },
     {
       "build": 422,
       "date": "2026-12-21",
@@ -240,12 +246,6 @@
       "date": "2026-11-12",
       "title": "Links to this page show the notebook",
       "detail": "Each page in Links to this page shows its notebook's icon, as in the sidebar: its letter on its colour, or a book for a wiki space. Then comes the notebook, a section group if there is one, and the section."
-    },
-    {
-      "build": 365,
-      "date": "2026-11-12",
-      "title": "Links to this page in every notebook",
-      "detail": "The foot of a page lists the pages that link to it, in every notebook, not only in wiki spaces. A click opens one. A page no other page links to shows nothing there."
     }
   ]
 }
