@@ -1,12 +1,18 @@
 {
   "app": "pactum",
-  "build": 113,
-  "commit": "0afcc8b",
-  "url": "https://github.com/kedavra-code/releases/releases/download/pactum-113/pactum.dmg",
-  "sha256": "0242fefae4876e236f5e3562e19748cfbc3f566d9742f89f8dccee5a225c5ec3",
+  "build": 114,
+  "commit": "145ec12",
+  "url": "https://github.com/kedavra-code/releases/releases/download/pactum-114/pactum.dmg",
+  "sha256": "c6ee4672826a70fc50e350bf5107c80f358456fa9bb5c94d2f190fe4a78c1340",
   "minimumSystemVersion": "26.0",
-  "notes": "Updates install by themselves at the next start",
+  "notes": "PDFs of all ISGs",
   "entries": [
+    {
+      "build": 114,
+      "date": "2026-12-21",
+      "title": "PDFs of all ISGs",
+      "detail": "A new button, PDFs of all ISGs, makes one PDF for each ISG, to give each team its own. Each PDF is what Copy picture makes of that ISG with Anonymize on: only that ISG has its name in the 2×2, also when the switch is off. pactum asks for a folder once and saves all PDFs there."
+    },
     {
       "build": 113,
       "date": "2026-12-09",
@@ -240,12 +246,6 @@
       "date": "2026-11-06",
       "title": "A Minimum Viable Efficiency for each efficiency KPI",
       "detail": "Data ISGs has a Minimum Viable Efficiency for each of the six efficiency KPIs, with the same selectors as the Minimum Viable Maturity. Your one value became each KPI's. Each efficiency spider draws them in amber, with the name under that spider; the Minimum Viable Maturity's name stands under the maturity spider. The 2×2 draws their mean. A switch Minimum Viable Efficiency, left of Minimum Viable Maturity, shows or hides it."
-    },
-    {
-      "build": 65,
-      "date": "2026-11-06",
-      "title": "A softer amber for the selected ISG",
-      "detail": "The amber behind the selected ISG's row, its figures and its spiders is softer, and so is the amber area in its spiders, like the cross-hatch in the 2×2."
     }
   ]
 }
