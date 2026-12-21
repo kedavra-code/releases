@@ -1,12 +1,18 @@
 {
   "app": "GLaDOS",
-  "build": 565,
-  "commit": "74a36fc",
-  "url": "https://github.com/kedavra-code/releases/releases/download/GLaDOS-565/GLaDOS.dmg",
-  "sha256": "8e58e118b01630e88b096c0669ce4b8acf06dfd2b1a5b8052f3095be4c07244d",
+  "build": 567,
+  "commit": "c192c06",
+  "url": "https://github.com/kedavra-code/releases/releases/download/GLaDOS-567/GLaDOS.dmg",
+  "sha256": "f21e9f6720eebf276a4bef6251a6115dc4b4b5d365f45928f61ac70c78bf86f1",
   "minimumSystemVersion": "26.0",
-  "notes": "She answers to Kokoro",
+  "notes": "Claude only: the model on this Mac is gone",
   "entries": [
+    {
+      "build": 567,
+      "date": "2026-12-21",
+      "title": "Claude only: the model on this Mac is gone",
+      "detail": "GLaDOS thinks with Claude only now: with an API key, or on your Claude plan. The local Qwen model, its 16 GB download and the \"On this Mac\" choice in Settings › Brain are gone, and \"switch to local\" does nothing. If it was chosen, she starts on Opus 5.5 with the API key. Its files stay on the Mac, because scripta uses them."
+    },
     {
       "build": 565,
       "date": "2026-12-09",
@@ -240,12 +246,6 @@
       "date": "2026-10-28",
       "title": "j4k and Cerebrum open in their own apps",
       "detail": "When the j4k and specula Mac apps are installed, GLaDOS and J.A.R.V.I.S. open them instead of a Chrome tab: \"show me my Doing tasks\" brings j4k to the front on that view, and \"open Cerebrum in 3D\", a search or \"start the film\" do it in specula's window. Without the apps, Chrome as before."
-    },
-    {
-      "build": 433,
-      "date": "2026-10-28",
-      "title": "Clearer names for the switches in Armarium",
-      "detail": "In Settings › Armarium the switches are called “Let GLaDOS and J.A.R.V.I.S. read in j4k”, “Let GLaDOS and J.A.R.V.I.S. read in Cerebrum” and “Let GLaDOS and J.A.R.V.I.S. generate reports in Cerebrum”. They work as before."
     }
   ]
 }
