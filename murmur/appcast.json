@@ -1,11 +1,11 @@
 {
   "app": "murmur",
-  "build": 225,
-  "commit": "37c3648",
-  "url": "https://github.com/kedavra-code/releases/releases/download/murmur-225/murmur.dmg",
-  "sha256": "a9c8a8939dcd410ea40d5102d7e32bcdef17b62b5025bf4d3616e03a977f6717",
+  "build": 226,
+  "commit": "593b3fc",
+  "url": "https://github.com/kedavra-code/releases/releases/download/murmur-226/murmur.dmg",
+  "sha256": "a7e2b8a8a9fbfbca393e7d3779c6682b85eefe6271ea91b1dae49e30907a4a0f",
   "minimumSystemVersion": "26.0",
-  "notes": "Updates install by themselves at the next start",
+  "notes": "Small fixes and improvements.",
   "entries": [
     {
       "build": 225,
