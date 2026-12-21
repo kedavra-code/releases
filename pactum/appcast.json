@@ -1,11 +1,11 @@
 {
   "app": "pactum",
-  "build": 114,
-  "commit": "145ec12",
-  "url": "https://github.com/kedavra-code/releases/releases/download/pactum-114/pactum.dmg",
-  "sha256": "c6ee4672826a70fc50e350bf5107c80f358456fa9bb5c94d2f190fe4a78c1340",
+  "build": 115,
+  "commit": "7177357",
+  "url": "https://github.com/kedavra-code/releases/releases/download/pactum-115/pactum.dmg",
+  "sha256": "fd59b238bece215a2136b158d30d152d18ecc60c3ff4c177738a0fb071fe6ffc",
   "minimumSystemVersion": "26.0",
-  "notes": "PDFs of all ISGs",
+  "notes": "Small fixes and improvements.",
   "entries": [
     {
       "build": 114,
