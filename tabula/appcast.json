@@ -1,11 +1,11 @@
 {
   "app": "tabula",
-  "build": 787,
-  "commit": "7d70e4e",
-  "url": "https://github.com/kedavra-code/releases/releases/download/tabula-787/tabula.dmg",
-  "sha256": "8fe28d13fc0849fdc3f19796f91c34d46cf19a9307e8d4986c808cd66054630f",
+  "build": 789,
+  "commit": "f26c13d",
+  "url": "https://github.com/kedavra-code/releases/releases/download/tabula-789/tabula.dmg",
+  "sha256": "1d07e7aa12b30032f63a02bc3ffe1fbaf38ec9f99b2d0031b167d73046b687db",
   "minimumSystemVersion": "26.0",
-  "notes": "An x empties every search field\nPriority lists read Low, Medium, High\nSort objectives and key results by name\nLinks in subtasks and comments are gold\nShorter cards in the Maximum view",
+  "notes": "Small fixes and improvements.",
   "entries": [
     {
       "build": 787,
