@@ -1,11 +1,11 @@
 {
   "app": "unus",
-  "build": 238,
-  "commit": "b3248ef",
-  "url": "https://github.com/kedavra-code/releases/releases/download/unus-238/unus.dmg",
-  "sha256": "9c386f984d1409eb1fedd6c13307dfdd80ccef8cfb1d579811b93a2c86f3a9ed",
+  "build": 239,
+  "commit": "a68bee0",
+  "url": "https://github.com/kedavra-code/releases/releases/download/unus-239/unus.dmg",
+  "sha256": "0c8236d8100139bdcc2d40cef5805c72d4729401cea1ef686566038e301c3d4f",
   "minimumSystemVersion": "26.0",
-  "notes": "Updates install by themselves at the next start",
+  "notes": "Small fixes and improvements.",
   "entries": [
     {
       "build": 238,
