@@ -1,11 +1,11 @@
 {
   "app": "specula",
-  "build": 139,
-  "commit": "2b8f1a6",
-  "url": "https://github.com/kedavra-code/releases/releases/download/specula-139/specula.dmg",
-  "sha256": "82b775fc52138914567658c9496a6462382fd0d2c987433580e1bf5cfbdfd3e4",
+  "build": 140,
+  "commit": "4d9e315",
+  "url": "https://github.com/kedavra-code/releases/releases/download/specula-140/specula.dmg",
+  "sha256": "390280202aefbfac419f3363ca876729b685f069e010ae801febc19e7bd4b1e8",
   "minimumSystemVersion": "26.0",
-  "notes": "Updates install by themselves at the next start",
+  "notes": "Small fixes and improvements.",
   "entries": [
     {
       "build": 139,
