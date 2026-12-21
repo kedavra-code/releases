@@ -1,17 +1,17 @@
 {
   "app": "GLaDOS",
-  "build": 567,
-  "commit": "c192c06",
-  "url": "https://github.com/kedavra-code/releases/releases/download/GLaDOS-567/GLaDOS.dmg",
-  "sha256": "f21e9f6720eebf276a4bef6251a6115dc4b4b5d365f45928f61ac70c78bf86f1",
+  "build": 570,
+  "commit": "5a81938",
+  "url": "https://github.com/kedavra-code/releases/releases/download/GLaDOS-570/GLaDOS.dmg",
+  "sha256": "cdeba3e6ca6373fb00640e486461ca6330e6149ffea8fd9ad58f7d0350ae6805",
   "minimumSystemVersion": "26.0",
-  "notes": "Claude only: the model on this Mac is gone",
+  "notes": "Small fixes and improvements.",
   "entries": [
     {
       "build": 567,
       "date": "2026-12-21",
       "title": "Claude only: the model on this Mac is gone",
-      "detail": "GLaDOS thinks with Claude only now: with an API key, or on your Claude plan. The local Qwen model, its 16 GB download and the \"On this Mac\" choice in Settings › Brain are gone, and \"switch to local\" does nothing. If it was chosen, she starts on Opus 5.5 with the API key. Its files stay on the Mac, because scripta uses them."
+      "detail": "GLaDOS thinks with Claude only now: with an API key, or on your Claude plan. The local Qwen model, its 16 GB download and the \"On this Mac\" choice in Settings › Brain are gone, and \"switch to local\" does nothing. If it was chosen, she starts on Opus 5.5 with the API key. Its files stay on the Mac; you may delete them by hand."
     },
     {
       "build": 565,
