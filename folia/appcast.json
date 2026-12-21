@@ -1,12 +1,18 @@
 {
   "app": "folia",
-  "build": 421,
-  "commit": "ab6eb49",
-  "url": "https://github.com/kedavra-code/releases/releases/download/folia-421/folia.dmg",
-  "sha256": "63fa2804a1cd60584ccbf52e46787b3669c6675605cfa9b0e62c69f1d8856c05",
+  "build": 422,
+  "commit": "bdb4a00",
+  "url": "https://github.com/kedavra-code/releases/releases/download/folia-422/folia.dmg",
+  "sha256": "db9244ae6dc05e215d58a0511f45148d3b29301400be7900fe10b75760ee3296",
   "minimumSystemVersion": "26.0",
-  "notes": "Each model’s minutes keep a heading of their own",
+  "notes": "Pictures come along when you copy part of a page",
   "entries": [
+    {
+      "build": 422,
+      "date": "2026-12-21",
+      "title": "Pictures come along when you copy part of a page",
+      "detail": "Text copied from one folia page and pasted into another now brings its pictures and files. Before, only the text came. A pasted picture shows at once, and folia then gives the new page its own copy of the file, also in another notebook. So the picture stays when the old page is deleted, and everyone who shares the new page can see it. One undo takes the whole paste back."
+    },
     {
       "build": 421,
       "date": "2026-12-21",
@@ -240,12 +246,6 @@
       "date": "2026-11-12",
       "title": "Links to this page in every notebook",
       "detail": "The foot of a page lists the pages that link to it, in every notebook, not only in wiki spaces. A click opens one. A page no other page links to shows nothing there."
-    },
-    {
-      "build": 364,
-      "date": "2026-11-12",
-      "title": "Link to page from the toolbar",
-      "detail": "A new button beside Link types [[ for you, and the list of pages opens. Select words first, and the list shows the pages they name, or offers a new page of that name. If you had set up your toolbar, folia adds the button once; Settings › Toolbar moves or hides it."
     }
   ]
 }
