@@ -1,11 +1,11 @@
 {
   "app": "folia",
-  "build": 422,
-  "commit": "bdb4a00",
-  "url": "https://github.com/kedavra-code/releases/releases/download/folia-422/folia.dmg",
-  "sha256": "db9244ae6dc05e215d58a0511f45148d3b29301400be7900fe10b75760ee3296",
+  "build": 423,
+  "commit": "e458fbf",
+  "url": "https://github.com/kedavra-code/releases/releases/download/folia-423/folia.dmg",
+  "sha256": "6b048f94576ff08015ceeb0e68b5f79d8e1c128ddd3bfd2fdb770981f6827d1b",
   "minimumSystemVersion": "26.0",
-  "notes": "Pictures come along when you copy part of a page",
+  "notes": "Small fixes and improvements.",
   "entries": [
     {
       "build": 422,
