@@ -1,12 +1,18 @@
 {
   "app": "scripta",
-  "build": 246,
-  "commit": "0a82bb5",
-  "url": "https://github.com/kedavra-code/releases/releases/download/scripta-246/scripta.dmg",
-  "sha256": "f63e2d2be67214f84ed3a55d15eda93cb37abf5dbc5dcf6c272f91a9f8f17fb6",
+  "build": 247,
+  "commit": "f371c00",
+  "url": "https://github.com/kedavra-code/releases/releases/download/scripta-247/scripta.dmg",
+  "sha256": "5e1e71ba9abe3fe7ef83aec6ef1c37c42babe43c684b277ccc03c1224efb5252",
   "minimumSystemVersion": "26.0",
-  "notes": "Every installed model has its button on a meeting\nQwen4 35B can write the minutes on this Mac",
+  "notes": "The Qwen3 button says Install",
   "entries": [
+    {
+      "build": 247,
+      "date": "2026-12-24",
+      "title": "The Qwen3 button says Install",
+      "detail": "Settings › Brain offered to \"Use GLaDOS's Copy\" of Qwen3 30B, although GLaDOS has no local model any more; only its old files are still on the Mac. When a model's files are already on this Mac, the button now says Install. It downloads nothing and takes no extra disk space."
+    },
     {
       "build": 246,
       "date": "2026-12-21",
@@ -240,12 +246,6 @@
       "date": "2026-10-20",
       "title": "The whole task at the end of the description",
       "detail": "In a task sent to j4k, the description now begins with the meeting, its day and the due date; the whole task follows them."
-    },
-    {
-      "build": 155,
-      "date": "2026-10-20",
-      "title": "Short task titles in j4k",
-      "detail": "A task sent to j4k now has a short title of a few words, written with the minutes. The whole task, as the minutes say it, is the first thing in its description."
     }
   ]
 }
