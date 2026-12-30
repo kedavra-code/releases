@@ -1,12 +1,24 @@
 {
   "app": "folia",
-  "build": 424,
-  "commit": "244d1c4",
-  "url": "https://github.com/kedavra-code/releases/releases/download/folia-424/folia.dmg",
-  "sha256": "20e18a19986cba031a2135d0015637a9634575e2c9b0529064c7d1af64200fd3",
+  "build": 428,
+  "commit": "06c7a05",
+  "url": "https://github.com/kedavra-code/releases/releases/download/folia-428/folia.dmg",
+  "sha256": "900f5fa8c72cecfabb15b02f35c9900f306184ee4b142f017ad01a5c4de48d7c",
   "minimumSystemVersion": "26.0",
-  "notes": "Settings moves like a window",
+  "notes": "A Markdown copy on one Mac is offered on your other Mac\nSearch finds every page’s text again, and folia uses far less internet",
   "entries": [
+    {
+      "build": 426,
+      "date": "2026-12-30",
+      "title": "A Markdown copy on one Mac is offered on your other Mac",
+      "detail": "When one of your Macs keeps a notebook’s Markdown copy and its folder is on this Mac too, in iCloud Drive for example, folia asks whether to keep it from here as well. One click takes the same folder; Not on this Mac is remembered. Settings, Markdown copies, shows which Mac keeps a copy where. And when you choose a folder that is inside a copy already, folia says so."
+    },
+    {
+      "build": 425,
+      "date": "2026-12-30",
+      "title": "Search finds every page’s text again, and folia uses far less internet",
+      "detail": "After a Mac woke from sleep, folia could take a moment without a sign-in for an empty library. It then showed no notebooks, search lost the text of every page for good, and a Mac that keeps Markdown copies loaded all pages again about once a minute, or moved the files of a small copy to its _archive folder. folia now keeps what it has until the sign-in is back, and reads what is missing by itself. Each device loads the text of every page once more after this update."
+    },
     {
       "build": 424,
       "date": "2026-12-21",
@@ -234,18 +246,6 @@
       "date": "2026-11-12",
       "title": "Copy or move a page, and you go with it",
       "detail": "After Copy to section… or Move to section…, folia opens the page where it went: the copy, or the moved page, in its new section. Of several pages, the one that was open, else the first."
-    },
-    {
-      "build": 367,
-      "date": "2026-11-12",
-      "title": "A list line moves alone",
-      "detail": "Backspace at the start of a list line joins it to the line above, and Delete at its end joins the line below. Tab moves only the line one level in. The lines below keep their level and their place. Backspace in the first line of a list still takes its bullet away."
-    },
-    {
-      "build": 366,
-      "date": "2026-11-12",
-      "title": "Links to this page show the notebook",
-      "detail": "Each page in Links to this page shows its notebook's icon, as in the sidebar: its letter on its colour, or a book for a wiki space. Then comes the notebook, a section group if there is one, and the section."
     }
   ]
 }
